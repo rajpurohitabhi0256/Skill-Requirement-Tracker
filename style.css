@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+  --border: #e2e8f0;
+  --text: #1e293b;
+  --muted: #64748b;
+  --accent: #2563eb;     /* Apna College blue */
+  --accent-hover: #1d4ed8;
+  --success: #10b981;
+  --warning: #facc15;
+  --radius: 10px;
+  --shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+}
+
+/* NAVBAR */
+.nav {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav h1 {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 20px;
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* GENERAL */
+.main {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 15px;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+input:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+/* BUTTONS */
+.btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+.btn:hover {
+  background: var(--accent-hover);
+  transform: scale(1.02);
+}
+.btn.small {
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+/* HEADERS & TEXT */
+h2 {
+  margin: 0 0 12px 0;
+  color: var(--text);
+}
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* DASHBOARD */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+.video-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+.video-card:hover {
+  transform: translateY(-4px);
+}
+.thumb {
+  height: 160px;
+  background-size: cover;
+  background-position: center;
+}
+.card-body {
+  padding: 14px;
+}
+.card-body h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+}
+.card-body p {
+  color: var(--muted);
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* PROGRESS BAR */
+.progress-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.progress-bar {
+  width: 220px;
+  height: 10px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), #3b82f6);
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+/* BADGES */
+.badge {
+  padding: 6px 8px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.badge.watched {
+  background: rgba(16,185,129,0.15);
+  color: var(--success);
+}
+.badge.pending {
+  background: rgba(37,99,235,0.1);
+  color: var(--accent);
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.45);
+}
+.modal.hidden {
+  display: none;
+}
+.modal-inner {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+.modal-close {
+  position: absolute;
+  right: 12px;
+  top: 8px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+/* FORMS PAGE (LOGIN/SIGNUP/FORGOT) */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.form-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 380px;
+  padding: 32px;
+  text-align: center;
+}
+.form-card h1 {
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.form-card p {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+.footer-links {
+  text-align: center;
+  margin-top: 14px;
+}
+.footer-links a {
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: none;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
+.progress-section {
+  margin-top: 40px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+}
+
+.progress-section h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.progress-section p {
+  margin-top: 8px;
+  font-weight: 600;
+  color: var(--accent);
+}

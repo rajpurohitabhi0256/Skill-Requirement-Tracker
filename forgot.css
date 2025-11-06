@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #050505;
+  --card-bg: #111111;
+  --border: #2b2b2b;
+  --text: #e7e7e7;
+  --muted: #9b9b9b;
+  --accent: #00e092;
+  --accent-hover: #00ffae;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  width: 380px;
+  padding: 36px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 255, 170, 0.05);
+}
+
+.card h1 {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 26px;
+}
+
+input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid var(--border);
+  padding: 14px 12px;
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+input:focus {
+  border-color: var(--accent);
+}
+
+label {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  color: var(--muted);
+  background: var(--card-bg);
+  padding: 0 4px;
+  pointer-events: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus + label,
+input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 10px;
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.btn {
+  width: 100%;
+  background: var(--accent);
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(0, 255, 170, 0.3);
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+  box-shadow: 0 0 18px rgba(0, 255, 170, 0.5);
+}
+
+.footer-links {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.footer-links a {
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}

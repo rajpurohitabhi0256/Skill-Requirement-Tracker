@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Skill Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <h1>Skill Tracker</h1>
+      <div class="nav-actions">
+        <span id="user-greeting"></span>
+        <button id="logout-btn" class="btn small">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <section class="dashboard-header">
+     
+      <header class="dashboard-header">
+  <h2>Your Learning Videos</h2>
+</header>
+
+<div id="cards" class="cards-grid"></div>
+
+<!-- move the progress tracker here -->
+<div class="progress-section">
+  <h3>Overall Progress</h3>
+  <div class="progress-bar">
+    <div id="progress-fill" class="progress-fill" style="width:0%"></div>
+  </div>
+  <p id="progress-text">0%</p>
+</div>
+
+    </section>
+
+    <div id="cards" class="cards-grid"></div>
+  </main>
+
+  <!-- Video Modal -->
+  <div id="player-modal" class="modal hidden">
+    <div class="modal-inner">
+      <button id="close-player" class="modal-close">×</button>
+      <div id="player-container"></div>
+      <div class="modal-footer">
+        <button id="mark-complete" class="btn">Mark as Completed</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
